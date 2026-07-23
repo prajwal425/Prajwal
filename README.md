@@ -1,25 +1,18 @@
-<h1 align="center">Hi 👋, I'm Prajwal S</h1>
-<h3 align="center">A SAP BUSINESS ONE FUNCTIONAL CONSULTENT from India</h3>
+# 💫 About Me:
+🔭 I’m currently working on SAP Business One implementation projects for manufacturing companies. <br>      Process optimization and automation using SAP B1. <br>      Exploring AI integration opportunities with ERP systems.<br><br>🌱 I’m currently learning Python Generative AI Agentic AI OpenAI APIs AI Agents and Automation Frameworks<br><br>👯 I’m looking to collaborate on SAP Business One implementation and enhancement projects. <br>      ERP automation solutions. AI-powered business applications.<br><br>🤝 I’m looking for help with Python programming. <br>      Generative AI application development. <br>      Agentic AI frameworks and workflows. <br>      Building AI-powered solutions integrated with business systems.<br><br>💬 Ask me about <br>      SAP Business One <br>      ERP Implementation <br>      Master Data Management DTW (Data Transfer Workbench) <br>      Inventory & Production Processes Manufacturing Industry Workflows Business Process Mapping<br><br>📫 How to reach me prajwalshanthraj@gmail.com<br><br>⚡ Fun fact I enjoy exploring how AI can enhance ERP systems and help businesses make smarter decisions.
 
-- 🔭 I’m currently working on **SAP Business One implementation projects for manufacturing companies. Process optimization and automation using SAP B1. Exploring AI integration opportunities with ERP systems.**
 
-- 🌱 I’m currently learning **Python Generative AI Agentic AI OpenAI APIs AI Agents and Automation Frameworks**
+## 🌐 Socials:
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/prajwal._22) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/prajwal s) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@SAP_B1.Kannada) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:prajwalshanthraj@gmail.com) 
 
-- 👯 I’m looking to collaborate on **SAP Business One implementation and enhancement projects. ERP automation solutions. AI-powered business applications.**
+# 💻 Tech Stack:
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Crystal](https://img.shields.io/badge/crystal-%23000000.svg?style=for-the-badge&logo=crystal&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=Prajwal425&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=Prajwal425&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=Prajwal425&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-- 🤝 I’m looking for help with **Python programming. Generative AI application development. Agentic AI frameworks and workflows. Building AI-powered solutions integrated with business systems.**
+---
+[![](https://komarev.com/ghpvc/?username=Prajwal425&icon=0&color=0)](https://visitcount.itsvg.in)
 
-- 💬 Ask me about **SAP Business One ERP Implementation Master Data Management DTW (Data Transfer Workbench) Inventory & Production Processes Manufacturing Industry Workflows Business Process Mapping**
-
-- 📫 How to reach me **prajwalshanthraj@gmail.com**
-
-- ⚡ Fun fact **I enjoy exploring how AI can enhance ERP systems and help businesses make smarter decisions.**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/prajwal s" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="prajwal s" height="30" width="40" /></a>
-<a href="https://instagram.com/prajwal._22" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="prajwal._22" height="30" width="40" /></a>
-</p>
-
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
